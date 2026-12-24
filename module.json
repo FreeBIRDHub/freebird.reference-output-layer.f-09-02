@@ -1,0 +1,71 @@
+{
+  "module_id": "freebird.reference-output-layer.f-09-02",
+  "module_type": "reference_output_layer",
+  "dependency_types": {
+    "references": [
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared",
+      "freebird.report-template.f-09-02"
+    ],
+    "derived_from": [
+      "freebird.report-template.f-09-02",
+      "freebird.semantic-integrations.f-09-02"
+    ]
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Reference output and data-point cubes for f-09-02."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube",
+      "row_selector": "rows selected by cube layer and report",
+      "rows_expected": 43,
+      "rows_written": 43,
+      "sha256": "a525e4379ea27f11ad614f6f297cf43825943cab4bff18e3f8f87432a69c8e01"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item",
+      "row_selector": "rows selected by owning cube",
+      "rows_expected": 124,
+      "rows_written": 124,
+      "sha256": "e0d67019aec691731abdf39aab910f764e702e6a09da6640a24d391a60a7cdf3"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_to_table",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "5be06e3d9add8aca473775a03f0919bc34e4d525319e3f29d6c4484aa090fa98"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.report-template.f-09-02": "v1.3.0",
+    "freebird.semantic-integrations.f-09-02": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.f-09-02",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.reference-output-layer.f-09-02"
+  },
+  "artefact_paths": "module"
+}
